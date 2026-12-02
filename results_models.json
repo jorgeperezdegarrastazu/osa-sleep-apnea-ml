@@ -1,0 +1,533 @@
+{
+  "classification": {
+    "Baseline (most frequent)": {
+      "accuracy": [
+        0.507,
+        0.007
+      ],
+      "sensitivity": [
+        0.0,
+        0.0
+      ],
+      "specificity": [
+        1.0,
+        0.0
+      ],
+      "precision": [
+        NaN,
+        NaN
+      ],
+      "f1": [
+        0.0,
+        0.0
+      ],
+      "auc": [
+        0.5,
+        0.0
+      ],
+      "best_params": [],
+      "confusion_oof": [
+        [
+          141,
+          0
+        ],
+        [
+          137,
+          0
+        ]
+      ]
+    },
+    "Logistic regression": {
+      "accuracy": [
+        0.709,
+        0.046
+      ],
+      "sensitivity": [
+        0.671,
+        0.027
+      ],
+      "specificity": [
+        0.744,
+        0.082
+      ],
+      "precision": [
+        0.723,
+        0.066
+      ],
+      "f1": [
+        0.695,
+        0.037
+      ],
+      "auc": [
+        0.789,
+        0.038
+      ],
+      "best_params": [
+        {
+          "C": 0.1
+        },
+        {
+          "C": 10
+        },
+        {
+          "C": 0.01
+        },
+        {
+          "C": 0.1
+        },
+        {
+          "C": 0.1
+        }
+      ],
+      "confusion_oof": [
+        [
+          105,
+          36
+        ],
+        [
+          45,
+          92
+        ]
+      ]
+    },
+    "LDA": {
+      "accuracy": [
+        0.705,
+        0.042
+      ],
+      "sensitivity": [
+        0.692,
+        0.088
+      ],
+      "specificity": [
+        0.716,
+        0.078
+      ],
+      "precision": [
+        0.706,
+        0.048
+      ],
+      "f1": [
+        0.696,
+        0.051
+      ],
+      "auc": [
+        0.789,
+        0.035
+      ],
+      "best_params": [],
+      "confusion_oof": [
+        [
+          101,
+          40
+        ],
+        [
+          42,
+          95
+        ]
+      ]
+    },
+    "k-NN": {
+      "accuracy": [
+        0.709,
+        0.025
+      ],
+      "sensitivity": [
+        0.723,
+        0.061
+      ],
+      "specificity": [
+        0.695,
+        0.059
+      ],
+      "precision": [
+        0.699,
+        0.031
+      ],
+      "f1": [
+        0.709,
+        0.028
+      ],
+      "auc": [
+        0.783,
+        0.052
+      ],
+      "best_params": [
+        {
+          "n_neighbors": 31
+        },
+        {
+          "n_neighbors": 31
+        },
+        {
+          "n_neighbors": 31
+        },
+        {
+          "n_neighbors": 21
+        },
+        {
+          "n_neighbors": 31
+        }
+      ],
+      "confusion_oof": [
+        [
+          98,
+          43
+        ],
+        [
+          38,
+          99
+        ]
+      ]
+    },
+    "SVM (RBF)": {
+      "accuracy": [
+        0.708,
+        0.032
+      ],
+      "sensitivity": [
+        0.744,
+        0.071
+      ],
+      "specificity": [
+        0.673,
+        0.049
+      ],
+      "precision": [
+        0.689,
+        0.029
+      ],
+      "f1": [
+        0.714,
+        0.041
+      ],
+      "auc": [
+        0.79,
+        0.052
+      ],
+      "best_params": [
+        {
+          "C": 0.1,
+          "gamma": 0.1
+        },
+        {
+          "C": 0.1,
+          "gamma": 0.1
+        },
+        {
+          "C": 0.1,
+          "gamma": 0.1
+        },
+        {
+          "C": 10,
+          "gamma": "scale"
+        },
+        {
+          "C": 0.1,
+          "gamma": 0.1
+        }
+      ],
+      "confusion_oof": [
+        [
+          95,
+          46
+        ],
+        [
+          35,
+          102
+        ]
+      ]
+    },
+    "Decision tree": {
+      "accuracy": [
+        0.676,
+        0.06
+      ],
+      "sensitivity": [
+        0.716,
+        0.09
+      ],
+      "specificity": [
+        0.639,
+        0.144
+      ],
+      "precision": [
+        0.669,
+        0.091
+      ],
+      "f1": [
+        0.685,
+        0.049
+      ],
+      "auc": [
+        0.74,
+        0.074
+      ],
+      "best_params": [
+        {
+          "max_depth": 5,
+          "min_samples_leaf": 10
+        },
+        {
+          "max_depth": 3,
+          "min_samples_leaf": 1
+        },
+        {
+          "max_depth": 5,
+          "min_samples_leaf": 10
+        },
+        {
+          "max_depth": null,
+          "min_samples_leaf": 10
+        },
+        {
+          "max_depth": 3,
+          "min_samples_leaf": 1
+        }
+      ],
+      "confusion_oof": [
+        [
+          90,
+          51
+        ],
+        [
+          39,
+          98
+        ]
+      ]
+    },
+    "Random forest": {
+      "accuracy": [
+        0.705,
+        0.054
+      ],
+      "sensitivity": [
+        0.752,
+        0.082
+      ],
+      "specificity": [
+        0.659,
+        0.104
+      ],
+      "precision": [
+        0.687,
+        0.059
+      ],
+      "f1": [
+        0.715,
+        0.048
+      ],
+      "auc": [
+        0.78,
+        0.062
+      ],
+      "best_params": [
+        {
+          "max_depth": 3,
+          "min_samples_leaf": 1
+        },
+        {
+          "max_depth": 5,
+          "min_samples_leaf": 1
+        },
+        {
+          "max_depth": 3,
+          "min_samples_leaf": 1
+        },
+        {
+          "max_depth": null,
+          "min_samples_leaf": 1
+        },
+        {
+          "max_depth": 5,
+          "min_samples_leaf": 1
+        }
+      ],
+      "confusion_oof": [
+        [
+          93,
+          48
+        ],
+        [
+          34,
+          103
+        ]
+      ]
+    },
+    "Gradient boosting": {
+      "accuracy": [
+        0.684,
+        0.043
+      ],
+      "sensitivity": [
+        0.701,
+        0.066
+      ],
+      "specificity": [
+        0.667,
+        0.082
+      ],
+      "precision": [
+        0.674,
+        0.046
+      ],
+      "f1": [
+        0.686,
+        0.041
+      ],
+      "auc": [
+        0.757,
+        0.078
+      ],
+      "best_params": [
+        {
+          "max_depth": 2,
+          "n_estimators": 100
+        },
+        {
+          "max_depth": 2,
+          "n_estimators": 100
+        },
+        {
+          "max_depth": 2,
+          "n_estimators": 100
+        },
+        {
+          "max_depth": 2,
+          "n_estimators": 100
+        },
+        {
+          "max_depth": 2,
+          "n_estimators": 100
+        }
+      ],
+      "confusion_oof": [
+        [
+          94,
+          47
+        ],
+        [
+          41,
+          96
+        ]
+      ]
+    }
+  },
+  "best_classifier": "SVM (RBF)",
+  "logreg_coefficients": {
+    "Weight": 0.67,
+    "Height": -0.12,
+    "Age": 0.7,
+    "Cervical": 0.35,
+    "BMI": 0.19
+  },
+  "rf_importances": {
+    "Weight": 0.178,
+    "Height": 0.143,
+    "Age": 0.236,
+    "Cervical": 0.181,
+    "BMI": 0.262
+  },
+  "regression_n": 455,
+  "regression": {
+    "Baseline (mean)": {
+      "mae": [
+        14.694,
+        2.086
+      ],
+      "rmse": [
+        18.178,
+        3.073
+      ],
+      "r2": [
+        -0.01,
+        0.008
+      ]
+    },
+    "Linear regression": {
+      "mae": [
+        12.804,
+        0.953
+      ],
+      "rmse": [
+        16.252,
+        1.474
+      ],
+      "r2": [
+        0.164,
+        0.181
+      ]
+    },
+    "Ridge": {
+      "mae": [
+        12.865,
+        1.01
+      ],
+      "rmse": [
+        16.341,
+        1.528
+      ],
+      "r2": [
+        0.155,
+        0.188
+      ]
+    },
+    "Lasso": {
+      "mae": [
+        12.886,
+        1.018
+      ],
+      "rmse": [
+        16.367,
+        1.522
+      ],
+      "r2": [
+        0.152,
+        0.186
+      ]
+    },
+    "k-NN": {
+      "mae": [
+        13.147,
+        1.454
+      ],
+      "rmse": [
+        16.688,
+        2.027
+      ],
+      "r2": [
+        0.129,
+        0.148
+      ]
+    },
+    "Decision tree": {
+      "mae": [
+        13.632,
+        1.138
+      ],
+      "rmse": [
+        17.505,
+        1.593
+      ],
+      "r2": [
+        0.027,
+        0.237
+      ]
+    },
+    "Random forest": {
+      "mae": [
+        12.96,
+        1.14
+      ],
+      "rmse": [
+        16.686,
+        1.703
+      ],
+      "r2": [
+        0.121,
+        0.189
+      ]
+    }
+  },
+  "ahi_std": 18.35
+}

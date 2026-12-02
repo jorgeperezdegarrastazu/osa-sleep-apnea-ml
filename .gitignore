@@ -1,0 +1,6 @@
+# clinical data: never commit
+*.xlsx
+OSA/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
